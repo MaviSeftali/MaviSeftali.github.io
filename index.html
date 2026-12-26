@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MaviŞeftali bağımsız oyun geliştirici web sitesi. Draw Memory ve yeni mobil oyunlar.">
+  <meta name="theme-color" content="#f3f7fc">
+  <title>MaviŞeftali</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f3f7fc'/%3E%3Cpath d='M32 20c-10 0-18 7.6-18 17 0 9.6 8 17 18 17s18-7.4 18-17c0-9.4-8-17-18-17Z' fill='%23ff8b60' stroke='%2315284a' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M32 20c0-5-1-8.5-3.5-10.5' fill='none' stroke='%2315284a' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M32 20c3-7.5 10.5-10.5 16.5-8.5-1.5 6.5-8.5 10-16.5 8.5Z' fill='%231e64dc' stroke='%2315284a' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sol Üst Hamburger Menü Butonu -->
+  <button
+    id="menu-toggle"
+    class="menu-toggle"
+    type="button"
+    aria-label="Menüyü aç"
+    aria-expanded="false"
+    aria-controls="side-drawer"
+  >
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+  </button>
+
+  <!-- Menü Arka Plan Örtüsü -->
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <!-- Soldan Açılan Gezinme Paneli -->
+  <aside
+    id="side-drawer"
+    class="side-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Gezinme menüsü"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <svg class="drawer-brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
+        </svg>
+        <span class="drawer-brand-text">MaviŞeftali</span>
+      </div>
+      <button id="drawer-close" class="drawer-close" type="button" aria-label="Menüyü kapat">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18" />
+          <path d="M6 6L18 18" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Ana menü">
+      <ul class="drawer-list">
+        <li>
+          <a href="index.html" class="drawer-link is-active" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5" />
+              <path d="M9.5 21v-6h5v6" />
+            </svg>
+            <span>Ana Sayfa</span>
+          </a>
+        </li>
+        <li>
+          <a href="gizlilik.html" class="drawer-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l7 3v5.2c0 4.5-3 8.5-7 9.8-4-1.3-7-5.3-7-9.8V6l7-3Z" />
+              <path d="M9.5 12l1.8 1.8 3.4-3.6" />
+            </svg>
+            <span>Gizlilik Politikaları</span>
+          </a>
+        </li>
+        <!--
+          İleride yeni sayfa eklemek için yukarıdaki <li> bloğunu kopyalayın:
+          <li>
+            <a href="hakkimda.html" class="drawer-link">
+              ... SVG ikon ...
+              <span>Hakkımda</span>
+            </a>
+          </li>
+        -->
+      </ul>
+    </nav>
+
+    <div class="drawer-footer">MaviŞeftali</div>
+  </aside>
+
+  <main class="page-container">
+    <!-- Üst Orta Başlık -->
+    <header class="site-masthead">
+      <div class="brand-mark-wrap" aria-hidden="true">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none">
+          <path d="M32 20C20.2 20 12 28.4 12 38.6C12 48.9 20.6 56.5 32 56.5C43.4 56.5 52 48.9 52 38.6C52 28.4 43.8 20 32 20Z" fill="#ff8b60" stroke="#15284a" stroke-width="3.2" stroke-linejoin="round" />
+          <path d="M32 20C29.4 22.8 28.5 27.6 29.8 32" stroke="#15284a" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M21 31.5C22.4 28.6 24.8 26.8 27.2 26.2" stroke="#fff4ee" stroke-width="2.8" stroke-linecap="round" />
+          <path d="M32 20C32 14.5 30.8 11 28 8.8" stroke="#15284a" stroke-width="3.2" stroke-linecap="round" />
+          <path d="M32 20C35.2 12 42.8 8.2 50 10.6C48.2 17.8 41 21.8 32 20Z" fill="#1e64dc" stroke="#15284a" stroke-width="3" stroke-linejoin="round" />
+          <path d="M35.5 18C39.2 15.8 42.8 14.5 46 13.8" stroke="#dcebff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </div>
+      <h1 class="brand-title">MaviŞeftali</h1>
+      <div class="brand-flourish" aria-hidden="true">
+        <span class="flourish-bar"></span>
+        <span class="flourish-dot"></span>
+      </div>
+    </header>
+
+    <!-- Oyunlarım Bölümü -->
+    <section class="games-section" aria-labelledby="games-heading">
+      <h2 id="games-heading" class="section-heading">Oyunlarım</h2>
+
+      <div class="games-grid">
+        <!-- Oyun Kartı: Draw Memory -->
+        <article class="game-card">
+          <div class="game-cover">
+            <!--
+              Kendi kapak görselinizi eklemek için dosyayı assets/images/ klasörüne koyun,
+              aşağıdaki <img> satırının yorum işaretini kaldırın ve .game-cover-placeholder bloğunu silin:
+              <img src="assets/images/draw-memory.png" alt="Draw Memory kapak görseli" class="game-cover-img">
+            -->
+            <div class="game-cover-placeholder" role="img" aria-label="Draw Memory çizim ve hafıza oyunu geçici kapak görseli">
+              <svg class="game-cover-art" viewBox="0 0 420 264" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Gentle dotted sketchbook sheet background -->
+                <rect width="420" height="264" fill="#dcebff" />
+                <g fill="#9ab9e6" fill-opacity="0.65">
+                  <circle cx="48" cy="40" r="2.2" />
+                  <circle cx="96" cy="40" r="2.2" />
+                  <circle cx="144" cy="40" r="2.2" />
+                  <circle cx="276" cy="40" r="2.2" />
+                  <circle cx="324" cy="40" r="2.2" />
+                  <circle cx="372" cy="40" r="2.2" />
+                  <circle cx="48" cy="88" r="2.2" />
+                  <circle cx="372" cy="88" r="2.2" />
+                  <circle cx="48" cy="136" r="2.2" />
+                  <circle cx="372" cy="136" r="2.2" />
+                  <circle cx="48" cy="184" r="2.2" />
+                  <circle cx="372" cy="184" r="2.2" />
+                  <circle cx="48" cy="232" r="2.2" />
+                  <circle cx="96" cy="232" r="2.2" />
+                  <circle cx="144" cy="232" r="2.2" />
+                  <circle cx="276" cy="232" r="2.2" />
+                  <circle cx="324" cy="232" r="2.2" />
+                  <circle cx="372" cy="232" r="2.2" />
+                </g>
+
+                <!-- Floating accent shapes -->
+                <circle cx="76" cy="184" r="14" fill="#ffe7dc" stroke="#15284a" stroke-width="2.5" />
+                <path d="M342 74l3.5 8 8 3.5-8 3.5-3.5 8-3.5-8-8-3.5 8-3.5 3.5-8Z" fill="#ff8b60" stroke="#15284a" stroke-width="2" stroke-linejoin="round" />
+
+                <!-- Back stacked card for depth -->
+                <rect x="118" y="42" width="184" height="184" rx="22" transform="rotate(-6 210 134)" fill="#ffe7dc" stroke="#15284a" stroke-width="3" />
+
+                <!-- Front sketchbook tile -->
+                <rect x="118" y="40" width="184" height="184" rx="22" fill="#ffffff" stroke="#15284a" stroke-width="3.2" />
+
+                <!-- Subtle inner guide grid -->
+                <path d="M150 96h120M150 132h120M150 168h120" stroke="#dcebff" stroke-width="2" stroke-linecap="round" />
+
+                <!-- Cobalt looping memory stroke -->
+                <path
+                  d="M156 176C152 132 190 100 212 126C232 148 206 174 192 152C180 132 222 86 262 96"
+                  stroke="#1e64dc"
+                  stroke-width="6.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+
+                <!-- Memory checkpoint nodes -->
+                <circle cx="156" cy="176" r="7.5" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" />
+                <circle cx="212" cy="126" r="6" fill="#ffffff" stroke="#15284a" stroke-width="2.6" />
+                <circle cx="262" cy="96" r="7.5" fill="#1e64dc" stroke="#15284a" stroke-width="2.6" />
+
+                <!-- Playful peach pencil angled at the top right -->
+                <g transform="rotate(-28 294 118)">
+                  <rect x="262" y="106" width="58" height="22" rx="5" fill="#ff8b60" stroke="#15284a" stroke-width="2.8" />
+                  <rect x="306" y="106" width="14" height="22" rx="3" fill="#dcebff" stroke="#15284a" stroke-width="2.8" />
+                  <path d="M262 106L242 117L262 128V106Z" fill="#fff4ee" stroke="#15284a" stroke-width="2.8" stroke-linejoin="round" />
+                  <path d="M249 113L242 117L249 121V113Z" fill="#15284a" />
+                </g>
+
+                <!-- Small hand-drawn spark -->
+                <path d="M88 68l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5 2.5-5.5Z" fill="#1e64dc" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="game-body">
+            <h3 class="game-title">Draw Memory</h3>
+            <p class="game-desc">Android için çizim ve hafıza oyunu.</p>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.maviseftali.drawmemory&pli=1"
+              class="play-store-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="play-store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.2 2.9a1.4 1.4 0 0 0-.7 1.2v15.8c0 .5.27.95.7 1.2l8.9-9.1-8.9-9.1Zm10 10.2 2.4 2.45-10.2 5.85 7.8-8.3Zm3.6-2.05 2.75 1.58c.6.35.6 1.2 0 1.55l-2.75 1.58-2.6-2.65 2.6-2.06ZM6.4 2.6l10.2 5.85-2.4 2.45-7.8-8.3Z" />
+              </svg>
+              <span>Google Play'de İndir</span>
+            </a>
+          </div>
+        </article>
+
+        <!--
+          İleride yeni oyun eklemek için yukarıdaki <article class="game-card">...</article>
+          bloğunu kopyalayıp buraya yapıştırın. Grid düzeni otomatik olarak çok sütunlu hale geçer.
+        -->
+      </div>
+    </section>
+
+    <!-- Sosyal Medya Hesaplarım Bölümü -->
+    <section class="social-section" aria-labelledby="social-heading">
+      <h2 id="social-heading" class="section-heading">Sosyal Medya Hesaplarım</h2>
+
+      <div class="social-grid">
+        <!-- YouTube -->
+        <a
+          href="https://www.youtube.com/@gorkemulker"
+          class="social-btn social-btn--youtube"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Görkem Ülker YouTube hesabı (yeni sekmede açılır)"
+        >
+          <span class="social-icon-frame" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2.5" y="5.5" width="19" height="13" rx="4" />
+              <path d="M10.2 9.4l4.8 2.6-4.8 2.6V9.4Z" fill="currentColor" stroke="none" />
+            </svg>
+          </span>
+          <span class="social-info">
+            <span class="social-name">Görkem Ülker</span>
+            <span class="social-platform">YouTube</span>
+          </span>
+        </a>
+
+        <!-- TikTok -->
+        <a
+          href="https://www.tiktok.com/@gorkemulker?lang=tr-TR"
+          class="social-btn social-btn--tiktok"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Görkem Ülker TikTok hesabı (yeni sekmede açılır)"
+        >
+          <span class="social-icon-frame" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z" />
+            </svg>
+          </span>
+          <span class="social-info">
+            <span class="social-name">Görkem Ülker</span>
+            <span class="social-platform">TikTok</span>
+          </span>
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://www.instagram.com/gorkemulkeeer/"
+          class="social-btn social-btn--instagram"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Görkem Ülker Instagram hesabı (yeni sekmede açılır)"
+        >
+          <span class="social-icon-frame" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none" />
+            </svg>
+          </span>
+          <span class="social-info">
+            <span class="social-name">Görkem Ülker</span>
+            <span class="social-platform">Instagram</span>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="current-year">2026</span> <span class="footer-brand">MaviŞeftali</span></span>
+      <a href="gizlilik.html" class="footer-link">Gizlilik Politikaları</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
