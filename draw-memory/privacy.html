@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Draw Memory gizlilik politikası ve 6698 sayılı KVKK aydınlatma metni (Türkçe / English).">
+  <meta name="theme-color" content="#f3f7fc">
+  <title>Draw Memory Gizlilik Politikası | MaviŞeftali</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f3f7fc'/%3E%3Cpath d='M32 20c-10 0-18 7.6-18 17 0 9.6 8 17 18 17s18-7.4 18-17c0-9.4-8-17-18-17Z' fill='%23ff8b60' stroke='%2315284a' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M32 20c0-5-1-8.5-3.5-10.5' fill='none' stroke='%2315284a' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M32 20c3-7.5 10.5-10.5 16.5-8.5-1.5 6.5-8.5 10-16.5 8.5Z' fill='%231e64dc' stroke='%2315284a' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body
+  data-title-tr="Draw Memory Gizlilik Politikası | MaviŞeftali"
+  data-title-en="Draw Memory Privacy Policy | MaviŞeftali"
+>
+  <!-- Sol Üst Hamburger Menü Butonu -->
+  <button
+    id="menu-toggle"
+    class="menu-toggle"
+    type="button"
+    aria-label="Menüyü aç"
+    data-aria-tr="Menüyü aç"
+    data-aria-en="Open menu"
+    aria-expanded="false"
+    aria-controls="side-drawer"
+  >
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+  </button>
+
+  <!-- Menü Arka Plan Örtüsü -->
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <!-- Soldan Açılan Gezinme Paneli -->
+  <aside
+    id="side-drawer"
+    class="side-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Gezinme menüsü"
+    data-aria-tr="Gezinme menüsü"
+    data-aria-en="Navigation menu"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <svg class="drawer-brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
+        </svg>
+        <span class="drawer-brand-text">MaviŞeftali</span>
+      </div>
+      <button
+        id="drawer-close"
+        class="drawer-close"
+        type="button"
+        aria-label="Menüyü kapat"
+        data-aria-tr="Menüyü kapat"
+        data-aria-en="Close menu"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18" />
+          <path d="M6 6L18 18" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Ana menü" data-aria-tr="Ana menü" data-aria-en="Main menu">
+      <ul class="drawer-list">
+        <li>
+          <a href="../index.html" class="drawer-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5" />
+              <path d="M9.5 21v-6h5v6" />
+            </svg>
+            <span data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Ana Sayfa</span>
+          </a>
+        </li>
+        <li>
+          <a href="../gizlilik.html" class="drawer-link is-active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l7 3v5.2c0 4.5-3 8.5-7 9.8-4-1.3-7-5.3-7-9.8V6l7-3Z" />
+              <path d="M9.5 12l1.8 1.8 3.4-3.6" />
+            </svg>
+            <span data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Gizlilik Politikaları</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="drawer-footer">MaviŞeftali</div>
+  </aside>
+
+  <main class="page-container">
+    <!-- Üst Marka Bağlantısı -->
+    <div class="legal-top-brand">
+      <a
+        href="../index.html"
+        class="brand-link"
+        aria-label="MaviŞeftali ana sayfasına dön"
+        data-aria-tr="MaviŞeftali ana sayfasına dön"
+        data-aria-en="Return to MaviŞeftali home page"
+      >
+        <svg class="brand-link-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
+        </svg>
+        <span class="brand-link-text">MaviŞeftali</span>
+      </a>
+    </div>
+
+    <!-- Belge Başlığı ve Dil Geçiş Anahtarı -->
+    <header class="legal-header">
+      <div class="doc-header-row">
+        <div class="doc-title-group">
+          <h1
+            class="doc-title"
+            data-i18n-tr="Gizlilik Politikası ve KVKK Aydınlatma Metni"
+            data-i18n-en="Privacy Policy"
+          >Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+          <p class="doc-subtitle">Draw Memory (com.maviseftali.drawmemory)</p>
+        </div>
+
+        <div
+          class="lang-switch"
+          role="group"
+          aria-label="Dil seçimi"
+          data-aria-tr="Dil seçimi"
+          data-aria-en="Language selection"
+          data-lang-switcher
+        >
+          <button type="button" class="lang-btn is-active" data-lang-btn="tr" aria-pressed="true">Türkçe</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">English</button>
+        </div>
+      </div>
+
+      <!-- Özet Künye -->
+      <div class="doc-meta-grid">
+        <div class="doc-meta-item">
+          <span class="doc-meta-label" data-i18n-tr="Uygulama" data-i18n-en="Application">Uygulama</span>
+          <span class="doc-meta-value">Draw Memory</span>
+        </div>
+        <div class="doc-meta-item">
+          <span class="doc-meta-label" data-i18n-tr="Geliştirici ve Veri Sorumlusu" data-i18n-en="Developer &amp; Data Controller">Geliştirici ve Veri Sorumlusu</span>
+          <span class="doc-meta-value">Görkem Ülker (MaviŞeftali)</span>
+        </div>
+        <div class="doc-meta-item">
+          <span class="doc-meta-label" data-i18n-tr="İletişim E-postası" data-i18n-en="Contact Email">İletişim E-postası</span>
+          <span class="doc-meta-value">
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>
+          </span>
+        </div>
+        <div class="doc-meta-item">
+          <span class="doc-meta-label" data-i18n-tr="Yürürlük ve Güncelleme Tarihi" data-i18n-en="Effective &amp; Updated Date">Yürürlük ve Güncelleme Tarihi</span>
+          <span class="doc-meta-value" data-i18n-tr="26 Aralık 2026" data-i18n-en="December 26, 2026">26 Aralık 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Ana Hukuki Metin -->
+    <article class="legal-sheet">
+      <!-- TÜRKÇE İÇERİK -->
+      <div class="legal-article" data-lang-content="tr">
+        <section class="legal-section-block">
+          <h2>1. Veri Sorumlusu ve Kapsam</h2>
+          <p>
+            Bu Gizlilik Politikası ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) Aydınlatma Metni,
+            <strong>Görkem Ülker (MaviŞeftali)</strong> tarafından geliştirilen ve Google Play Store üzerinden
+            <code>com.maviseftali.drawmemory</code> paket adıyla sunulan <strong>Draw Memory</strong> mobil
+            uygulamasının kullanımına ilişkin veri işleme esaslarını açıklar.
+          </p>
+          <p>
+            6698 sayılı KVKK kapsamında veri sorumlusu <strong>Görkem Ülker (MaviŞeftali)</strong>'dir. Gizlilik ve
+            kişisel verilerle ilgili her türlü soru veya başvurunuz için
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>
+            adresinden iletişime geçebilirsiniz.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>2. İşlenen Kişisel Veriler</h2>
+          <p>
+            Draw Memory uygulaması kullanıcı hesabı oluşturmaz ve ad, soyad, şifre, telefon numarası veya ödeme bilgisi
+            gibi doğrudan kimlik verilerinizi talep etmez. Oyun ilerlemesi ve uygulama içi ayarlar cihazınızda yerel
+            olarak tutulur.
+          </p>
+          <p>
+            Bununla birlikte, uygulamanın çalışması, hata tespiti ve reklam gösterimi amacıyla entegre edilen üçüncü
+            taraf yazılım geliştirme kitleri (SDK) tarafından aşağıdaki teknik veriler otomatik olarak işlenebilir:
+          </p>
+          <ul>
+            <li>IP adresi ve bu adresten türetilebilen yaklaşık ülke veya bölge bilgisi</li>
+            <li>Cihaz modeli, üreticisi, ekran çözünürlüğü, dil tercihi ve işletim sistemi bilgileri</li>
+            <li>Uygulama kullanım istatistikleri, oturum süreleri, performans ve çökme/tanılama kayıtları</li>
+            <li>Google Reklam Kimliği (AAID) ve reklam görüntüleme/tıklama etkileşim verileri</li>
+            <li>Destek veya yasal başvuru için e-posta göndermeniz halinde paylaştığınız e-posta adresi ve mesaj içeriği</li>
+          </ul>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>3. İşleme Amaçları ve Hukuki Sebepler</h2>
+          <p>Yukarıda belirtilen veriler, 6698 sayılı KVKK'nın 5. maddesinde yer alan hukuki sebeplere dayanılarak aşağıdaki amaçlarla işlenir:</p>
+          <ul>
+            <li>Uygulamanın sorunsuz çalışmasını sağlamak, oyun deneyimini ve kararlılığını iyileştirmek (sözleşmenin ifası ve meşru menfaat)</li>
+            <li>Teknik hataları, performans sorunlarını ve çökmeleri tespit edip gidermek (meşru menfaat)</li>
+            <li>Hile, sahtecilik ve kötüye kullanım girişimlerini önleyerek uygulama güvenliğini korumak (meşru menfaat ve hukuki yükümlülük)</li>
+            <li>Uygulamanın ücretsiz sunulabilmesi amacıyla Google AdMob üzerinden reklam göstermek ve ilgili reklam tercihlerine/rıza ekranlarına göre kişiselleştirilmiş veya kişiselleştirilmemiş reklam sunmak (meşru menfaat ve gerektiğinde açık rıza)</li>
+            <li>Kullanıcı taleplerini yanıtlamak ve yürürlükteki mevzuattan doğan yasal yükümlülükleri yerine getirmek (hukuki yükümlülük)</li>
+          </ul>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>4. Üçüncü Taraf Hizmetler ve Yurt Dışına Veri Aktarımı</h2>
+          <p>
+            Draw Memory; dağıtım, reklam gösterimi ve oyun motoru altyapısı için aşağıdaki üçüncü taraf hizmet
+            sağlayıcılarını kullanır. Bu sağlayıcıların kendi gizlilik politikalarını inceleyebilirsiniz:
+          </p>
+          <ul class="service-links-list">
+            <li>
+              <a class="service-link-card" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+                <span>Google Play Services</span>
+                <span class="service-link-domain">policies.google.com/privacy</span>
+              </a>
+            </li>
+            <li>
+              <a class="service-link-card" href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">
+                <span>Google AdMob</span>
+                <span class="service-link-domain">support.google.com/admob/answer/6128543</span>
+              </a>
+            </li>
+            <li>
+              <a class="service-link-card" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">
+                <span>Unity</span>
+                <span class="service-link-domain">unity.com/legal/privacy-policy</span>
+              </a>
+            </li>
+          </ul>
+          <p>
+            Belirtilen üçüncü taraf sağlayıcıların sunucuları Türkiye dışında bulunabileceğinden, teknik, tanılama ve
+            reklam verileri KVKK'nın 8. ve 9. maddelerinde öngörülen şartlar ile ilgili sağlayıcıların güvenlik ve
+            gizlilik güvenceleri çerçevesinde yurt dışındaki sunuculara aktarılabilir. Geliştirici, kişisel verilerinizi
+            üçüncü kişilere doğrudan satmaz.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>5. Veri Saklama Süreleri ve Güvenlik</h2>
+          <p>
+            Geliştiriciye ait ayrı bir sunucuda kullanıcı hesabı veya profil veritabanı tutulmamaktadır. Uygulama içi
+            yerel kayıtlar siz uygulamayı cihazınızdan kaldırana veya uygulama verilerini temizleyene kadar cihazınızda
+            kalır. Üçüncü taraf SDK'lar tarafından işlenen teknik ve reklam verileri, ilgili sağlayıcıların kendi
+            gizlilik politikalarında belirtilen süreler boyunca saklanır ve süre sonunda silinir veya anonimleştirilir.
+          </p>
+          <p>
+            E-posta yoluyla ilettiğiniz destek veya KVKK başvuru kayıtları yalnızca talebinizin sonuçlandırılması ve
+            gerekli yasal süreler boyunca güvenli biçimde muhafaza edilir. Verilerin yetkisiz erişime, kayba veya
+            kötüye kullanıma karşı korunması için uygun teknik ve idari önlemler uygulanır; olası bir veri ihlali
+            durumunda yürürlükteki mevzuat kapsamında gerekli bildirimler gecikmeksizin yapılır.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>6. Çocukların Gizliliği</h2>
+          <p>
+            Draw Memory, Google Play Store'da <strong>13 yaş ve üzeri (13+)</strong> hedef kitle için sunulmaktadır.
+            Uygulama, <strong>13 yaşın altındaki</strong> çocuklardan (Avrupa Ekonomik Alanı / GDPR kapsamındaki
+            ülkelerde geçerli yerel yasal dijital rıza yaş sınırının altındaki kişilerden) bilerek kişisel veri
+            toplamaz.
+          </p>
+          <p>
+            Bir ebeveyn veya yasal vasi, çocuğunun bilgisi dışında kişisel veri paylaştığını düşünüyorsa
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>
+            adresinden bize ulaşabilir. Bildirim üzerine ilgili verilerin silinmesi için derhal gerekli işlem yapılır.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>7. Hesap ve Veri Silme ile Reklam Tercihleri</h2>
+          <div class="legal-callout">
+            <p>
+              <strong>Kullanıcı hesabı yoktur:</strong> Draw Memory herhangi bir üyelik veya kullanıcı hesabı
+              oluşturmaz; dolayısıyla silinmesi gereken bir uygulama içi hesap bulunmaz.
+            </p>
+            <p>
+              Cihazınızda yerel olarak tutulan oyun verilerini silmek için uygulamayı cihazınızdan kaldırabilir veya
+              Android cihaz ayarlarından Draw Memory uygulama verilerini temizleyebilirsiniz. Kişiselleştirilmiş
+              reklamları kapatmak veya Reklam Kimliğinizi sıfırlamak için cihazınızın
+              <strong>Ayarlar &gt; Google &gt; Reklamlar</strong> (veya cihaz modeline göre Gizlilik / Reklamlar)
+              bölümünü kullanabilirsiniz.
+            </p>
+            <p>
+              Veri erişimi, izin geri çekme veya silme talepleriniz için her zaman
+              <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>
+              adresine e-posta gönderebilirsiniz.
+            </p>
+          </div>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>8. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
+          <p>6698 sayılı KVKK'nın 11. maddesi uyarınca veri sahibi olarak aşağıdaki haklara sahipsiniz:</p>
+          <ul>
+            <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme</li>
+            <li>Kişisel verileriniz işlenmişse buna ilişkin bilgi talep etme</li>
+            <li>İşlenme amacını ve bu verilerin amacına uygun kullanılıp kullanılmadığını öğrenme</li>
+            <li>Yurt içinde veya yurt dışında kişisel verilerin aktarıldığı üçüncü kişileri bilme</li>
+            <li>Kişisel verilerin eksik veya yanlış işlenmiş olması halinde bunların düzeltilmesini isteme</li>
+            <li>KVKK'nın 7. maddesinde öngörülen şartlar çerçevesinde kişisel verilerin silinmesini veya yok edilmesini isteme</li>
+            <li>Düzeltme, silme ve yok etme işlemlerinin verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme</li>
+            <li>İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme</li>
+            <li>Kişisel verilerin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme</li>
+          </ul>
+          <p>
+            Bu haklarınıza ilişkin taleplerinizi
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>
+            adresine iletebilirsiniz. Başvurularınız talebin niteliğine göre en kısa sürede ve en geç 30 gün içinde
+            ücretsiz olarak sonuçlandırılır.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>9. Politika Değişiklikleri ve İletişim</h2>
+          <p>
+            Bu Gizlilik Politikası ve Aydınlatma Metni, uygulamadaki değişiklikler veya yasal gereklilikler
+            doğrultusunda zaman zaman güncellenebilir. Güncellenen metin, yeni yürürlük tarihiyle birlikte bu sayfada
+            yayınlandığı anda geçerli olur.
+          </p>
+          <p>
+            Geliştirici / Veri Sorumlusu: <strong>Görkem Ülker (MaviŞeftali)</strong><br>
+            E-posta: <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a><br>
+            Son güncelleme: <strong>26 Aralık 2026</strong>
+          </p>
+        </section>
+      </div>
+
+      <!-- ENGLISH CONTENT -->
+      <div class="legal-article" data-lang-content="en" hidden>
+        <section class="legal-section-block">
+          <h2>1. Overview and Data Controller</h2>
+          <p>
+            This Privacy Policy describes how information is handled when you use the <strong>Draw Memory</strong>
+            mobile application (Google Play package name: <code>com.maviseftali.drawmemory</code>), developed and
+            published by <strong>Görkem Ülker (MaviŞeftali)</strong>.
+          </p>
+          <p>
+            For purposes of applicable data protection laws, the data controller is
+            <strong>Görkem Ülker (MaviŞeftali)</strong>. If you have any questions or privacy requests, please contact
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>2. Information Collected</h2>
+          <p>
+            Draw Memory does not require you to create an account and does not directly ask for your name, password,
+            phone number, or payment details. Gameplay progress and preferences are stored locally on your device.
+          </p>
+          <p>
+            However, third-party SDKs integrated into the app to deliver core functionality, diagnostics, and
+            advertising may automatically collect technical information such as:
+          </p>
+          <ul>
+            <li>IP address and approximate country or region derived from it</li>
+            <li>Device model, manufacturer, screen size, language settings, and operating system version</li>
+            <li>App usage data, session duration, performance metrics, and crash/diagnostic logs</li>
+            <li>Mobile Advertising ID (Google AAID) and ad impression/interaction signals</li>
+            <li>Any contact details and message content you voluntarily share when emailing us for support</li>
+          </ul>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>3. How We Use Information</h2>
+          <p>Technical and diagnostic information processed through the app and its integrated services is used to:</p>
+          <ul>
+            <li>Operate, maintain, and improve Draw Memory gameplay and stability</li>
+            <li>Analyze crashes, bugs, and technical performance issues</li>
+            <li>Detect and prevent fraud, cheating, abuse, or security threats</li>
+            <li>Serve advertising via Google AdMob so the app can remain free to play, respecting applicable consent choices</li>
+            <li>Respond to user support inquiries and comply with legal obligations</li>
+          </ul>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>4. Third-Party Services and International Transfers</h2>
+          <p>
+            Draw Memory uses the following third-party services for distribution, advertising, and game engine
+            functionality. Each service operates under its own privacy policy:
+          </p>
+          <ul class="service-links-list">
+            <li>
+              <a class="service-link-card" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+                <span>Google Play Services</span>
+                <span class="service-link-domain">policies.google.com/privacy</span>
+              </a>
+            </li>
+            <li>
+              <a class="service-link-card" href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">
+                <span>Google AdMob</span>
+                <span class="service-link-domain">support.google.com/admob/answer/6128543</span>
+              </a>
+            </li>
+            <li>
+              <a class="service-link-card" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">
+                <span>Unity</span>
+                <span class="service-link-domain">unity.com/legal/privacy-policy</span>
+              </a>
+            </li>
+          </ul>
+          <p>
+            Because these providers operate globally, technical and advertising data may be transferred to and
+            processed on servers outside your country of residence, subject to the safeguards and legal mechanisms
+            maintained by each provider. We do not directly sell your personal information.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>5. Children's Privacy</h2>
+          <p>
+            Draw Memory is intended for users aged <strong>13 and older (13+)</strong> on Google Play. We do not
+            knowingly collect personal data from children <strong>under the age of 13</strong> (or under the higher
+            applicable age of digital consent required by local laws in the European Economic Area under the GDPR).
+          </p>
+          <p>
+            If you are a parent or legal guardian and believe a child has provided personal data through the app or
+            by contacting us, please email
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>
+            so we can take immediate steps to delete such information.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>6. Data Retention, Security, and Breach Notification</h2>
+          <p>
+            We do not host user account databases on our own servers. Local gameplay data stays on your device until
+            you clear the app data or uninstall Draw Memory. Data collected by third-party SDKs is retained only for
+            the periods described in their respective privacy policies. Support emails are kept only as long as
+            necessary to resolve your request and meet legal obligations.
+          </p>
+          <p>
+            We rely on reasonable technical and organizational safeguards to protect information against unauthorized
+            access, alteration, disclosure, or destruction. In the event of a personal data breach affecting your
+            rights, we will notify you and relevant supervisory authorities without undue delay as required by
+            applicable law.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>7. Your Privacy Rights (GDPR / EEA and CCPA / CPRA)</h2>
+          <p>
+            <strong>For users in the EEA, UK, and similar jurisdictions (GDPR):</strong> Where GDPR applies, data is
+            processed on the legal bases of legitimate interests (app stability, diagnostics, security), performance
+            of the service, legal obligations, and consent (where required for personalized advertising). You have the
+            right to access, rectify, or erase your personal data, restrict or object to processing, request data
+            portability, withdraw consent at any time without affecting prior lawful processing, and lodge a complaint
+            with your local data protection authority.
+          </p>
+          <p>
+            <strong>For California residents (CCPA / CPRA):</strong> We do not directly sell your personal
+            information for monetary compensation. Third-party advertising partners may process device identifiers for
+            ad delivery or measurement, which may be considered "sharing" for cross-context behavioral advertising.
+            You have the right to know/access, correct, or delete personal information, opt out of sale/sharing, and
+            not be discriminated against for exercising these rights.
+          </p>
+          <p>
+            To submit a privacy rights request, email
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>8. Consent, Opt-Out, and Account / Data Deletion</h2>
+          <div class="legal-callout">
+            <p>
+              <strong>No user accounts:</strong> Draw Memory does not create user accounts or logins, so there is no
+              in-app account to delete.
+            </p>
+            <p>
+              You can remove all local game data by clearing app storage in Android settings or uninstalling Draw
+              Memory (which also stops further data collection by the app). To reset your Advertising ID or opt out of
+              personalized ads, adjust your device settings under
+              <strong>Settings &gt; Google &gt; Ads</strong> (or Privacy / Ads, depending on your Android version).
+            </p>
+            <p>
+              For any data access, consent withdrawal, or deletion request, please contact
+              <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>.
+            </p>
+          </div>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>9. Changes to This Policy and Contact</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect app updates, third-party SDK changes, or
+            legal requirements. Any revisions will be posted on this page with an updated effective date and will
+            take effect once published.
+          </p>
+          <p>
+            Developer / Data Controller: <strong>Görkem Ülker (MaviŞeftali)</strong><br>
+            Email: <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a><br>
+            Effective date: <strong>December 26, 2026</strong>
+          </p>
+        </section>
+      </div>
+    </article>
+
+    <!-- Alt Sayfa Gezinme Çubuğu -->
+    <nav
+      class="doc-nav-bar"
+      aria-label="Belge gezinmesi"
+      data-aria-tr="Belge gezinmesi"
+      data-aria-en="Document navigation"
+    >
+      <a href="../gizlilik.html" class="back-home-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5" />
+          <path d="M11 18l-6-6 6-6" />
+        </svg>
+        <span data-i18n-tr="Gizlilik Politikalarına Dön" data-i18n-en="Back to Privacy Policies">Gizlilik Politikalarına Dön</span>
+      </a>
+      <a href="terms.html" class="back-home-btn">
+        <span data-i18n-tr="Kullanım Koşulları" data-i18n-en="Terms of Service">Kullanım Koşulları</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="current-year">2026</span> <span class="footer-brand">MaviŞeftali</span></span>
+      <a href="../gizlilik.html" class="footer-link" data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Gizlilik Politikaları</a>
+    </div>
+  </footer>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Draw Memory kullanım koşulları / Terms of Service (Türkçe / English).">
+  <meta name="theme-color" content="#f3f7fc">
+  <title>Draw Memory Kullanım Koşulları | MaviŞeftali</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f3f7fc'/%3E%3Cpath d='M32 20c-10 0-18 7.6-18 17 0 9.6 8 17 18 17s18-7.4 18-17c0-9.4-8-17-18-17Z' fill='%23ff8b60' stroke='%2315284a' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M32 20c0-5-1-8.5-3.5-10.5' fill='none' stroke='%2315284a' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M32 20c3-7.5 10.5-10.5 16.5-8.5-1.5 6.5-8.5 10-16.5 8.5Z' fill='%231e64dc' stroke='%2315284a' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body
+  data-title-tr="Draw Memory Kullanım Koşulları | MaviŞeftali"
+  data-title-en="Draw Memory Terms of Service | MaviŞeftali"
+>
+  <!-- Sol Üst Hamburger Menü Butonu -->
+  <button
+    id="menu-toggle"
+    class="menu-toggle"
+    type="button"
+    aria-label="Menüyü aç"
+    data-aria-tr="Menüyü aç"
+    data-aria-en="Open menu"
+    aria-expanded="false"
+    aria-controls="side-drawer"
+  >
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+    <span class="hamburger-line"></span>
+  </button>
+
+  <!-- Menü Arka Plan Örtüsü -->
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <!-- Soldan Açılan Gezinme Paneli -->
+  <aside
+    id="side-drawer"
+    class="side-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Gezinme menüsü"
+    data-aria-tr="Gezinme menüsü"
+    data-aria-en="Navigation menu"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div class="drawer-brand">
+        <svg class="drawer-brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
+        </svg>
+        <span class="drawer-brand-text">MaviŞeftali</span>
+      </div>
+      <button
+        id="drawer-close"
+        class="drawer-close"
+        type="button"
+        aria-label="Menüyü kapat"
+        data-aria-tr="Menüyü kapat"
+        data-aria-en="Close menu"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18" />
+          <path d="M6 6L18 18" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Ana menü" data-aria-tr="Ana menü" data-aria-en="Main menu">
+      <ul class="drawer-list">
+        <li>
+          <a href="../index.html" class="drawer-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5" />
+              <path d="M9.5 21v-6h5v6" />
+            </svg>
+            <span data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Ana Sayfa</span>
+          </a>
+        </li>
+        <li>
+          <a href="../gizlilik.html" class="drawer-link is-active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l7 3v5.2c0 4.5-3 8.5-7 9.8-4-1.3-7-5.3-7-9.8V6l7-3Z" />
+              <path d="M9.5 12l1.8 1.8 3.4-3.6" />
+            </svg>
+            <span data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Gizlilik Politikaları</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="drawer-footer">MaviŞeftali</div>
+  </aside>
+
+  <main class="page-container">
+    <!-- Üst Marka Bağlantısı -->
+    <div class="legal-top-brand">
+      <a
+        href="../index.html"
+        class="brand-link"
+        aria-label="MaviŞeftali ana sayfasına dön"
+        data-aria-tr="MaviŞeftali ana sayfasına dön"
+        data-aria-en="Return to MaviŞeftali home page"
+      >
+        <svg class="brand-link-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
+          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
+        </svg>
+        <span class="brand-link-text">MaviŞeftali</span>
+      </a>
+    </div>
+
+    <!-- Belge Başlığı ve Dil Geçiş Anahtarı -->
+    <header class="legal-header">
+      <div class="doc-header-row">
+        <div class="doc-title-group">
+          <h1
+            class="doc-title"
+            data-i18n-tr="Kullanım Koşulları"
+            data-i18n-en="Terms of Service"
+          >Kullanım Koşulları</h1>
+          <p class="doc-subtitle">Draw Memory (com.maviseftali.drawmemory)</p>
+        </div>
+
+        <div
+          class="lang-switch"
+          role="group"
+          aria-label="Dil seçimi"
+          data-aria-tr="Dil seçimi"
+          data-aria-en="Language selection"
+          data-lang-switcher
+        >
+          <button type="button" class="lang-btn is-active" data-lang-btn="tr" aria-pressed="true">Türkçe</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">English</button>
+        </div>
+      </div>
+
+      <!-- Özet Künye -->
+      <div class="doc-meta-grid">
+        <div class="doc-meta-item">
+          <span class="doc-meta-label" data-i18n-tr="Uygulama" data-i18n-en="Application">Uygulama</span>
+          <span class="doc-meta-value">Draw Memory</span>
+        </div>
+        <div class="doc-meta-item">
+          <span class="doc-meta-label" data-i18n-tr="Geliştirici" data-i18n-en="Developer">Geliştirici</span>
+          <span class="doc-meta-value">Görkem Ülker (MaviŞeftali)</span>
+        </div>
+        <div class="doc-meta-item">
+          <span class="doc-meta-label" data-i18n-tr="İletişim E-postası" data-i18n-en="Contact Email">İletişim E-postası</span>
+          <span class="doc-meta-value">
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>
+          </span>
+        </div>
+        <div class="doc-meta-item">
+          <span class="doc-meta-label" data-i18n-tr="Yürürlük ve Güncelleme Tarihi" data-i18n-en="Effective &amp; Updated Date">Yürürlük ve Güncelleme Tarihi</span>
+          <span class="doc-meta-value" data-i18n-tr="26 Aralık 2026" data-i18n-en="December 26, 2026">26 Aralık 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Ana Hukuki Metin -->
+    <article class="legal-sheet legal-sheet--terms">
+      <!-- TÜRKÇE İÇERİK -->
+      <div class="legal-article" data-lang-content="tr">
+        <section class="legal-section-block">
+          <h2>1. Koşulların Kabulü</h2>
+          <p>
+            <strong>Draw Memory</strong> (<code>com.maviseftali.drawmemory</code>) mobil uygulamasını indirerek,
+            yükleyerek veya kullanarak bu Kullanım Koşulları'nı ve
+            <a class="doc-link" href="privacy.html">Gizlilik Politikası</a>'nı kabul etmiş sayılırsınız. Bu
+            koşulları kabul etmiyorsanız uygulamayı kullanmamalı ve cihazınızdan kaldırmalısınız.
+          </p>
+          <p>
+            Uygulama Google Play'de <strong>13 yaş ve üzeri (13+)</strong> kullanıcılar için sunulmaktadır. Bulunduğunuz
+            ülkedeki yasalara göre reşit değilseniz uygulamayı yalnızca ebeveyn veya yasal vasinizin onayı ve
+            gözetimi altında kullanabilirsiniz.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>2. Fikri Mülkiyet ve Telif Hakları</h2>
+          <p>
+            Draw Memory uygulamasındaki tüm kaynak kodları, görseller, çizimler, ses efektleri, arayüz tasarımları,
+            oyun mekanikleri, metinler, marka unsurları ve logolar <strong>Görkem Ülker (MaviŞeftali)</strong>'ye
+            aittir veya lisanslı olarak kullanılmaktadır.
+          </p>
+          <p>
+            Bu koşullar size uygulamayı yalnızca kişisel ve ticari olmayan eğlence amacıyla uyumlu bir cihazda
+            kullanmanız için sınırlı, devredilemez, münhasır olmayan ve geri alınabilir bir kullanım lisansı verir.
+            Geliştiricinin önceden yazılı izni olmaksızın uygulamanın herhangi bir bölümü kopyalanamaz, dağıtılamaz,
+            satılamaz veya türev çalışma olarak yeniden yayımlanamaz.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>3. Kullanım Kuralları ve Yasaklı Davranışlar</h2>
+          <p>Uygulamayı kullanırken aşağıda belirtilen davranışlardan kaçınmayı kabul edersiniz:</p>
+          <ul>
+            <li>Hile yazılımı, bot, otomasyon aracı veya oyun açıklarından yararlanarak haksız avantaj elde etmek</li>
+            <li>Uygulamaya tersine mühendislik uygulamak, kaynak kodunu çözmeye (decompile/disassemble) veya değiştirmeye çalışmak</li>
+            <li>Uygulamayı resmi olmayan kaynaklardan değiştirerek yeniden paketlemek veya dağıtmak</li>
+            <li>Uygulamanın çalışmasını, güvenliğini veya reklam gösterim sistemlerini engellemeye, manipüle etmeye ya da suistimal etmeye çalışmak</li>
+            <li>Uygulamayı yürürlükteki yasalara veya üçüncü kişilerin haklarına aykırı biçimde kullanmak</li>
+          </ul>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>4. Reklamlar ve Üçüncü Taraf Hizmetler</h2>
+          <p>
+            Draw Memory ücretsiz olarak sunulan reklam destekli bir mobil oyundur. Uygulama içinde
+            <strong>Google AdMob</strong> aracılığıyla reklamlar gösterilebilir; ayrıca oyun altyapısı ve dağıtım
+            için <strong>Google Play Services</strong> ve <strong>Unity</strong> hizmetleri kullanılır.
+          </p>
+          <p>
+            Üçüncü taraf reklamlar aracılığıyla yönlendirilen harici web siteleri, uygulamalar veya hizmetler
+            geliştiricinin kontrolü altında değildir. Bu hizmetlerin içeriği, güvenliği ve kullanım koşulları ilgili
+            üçüncü tarafların sorumluluğundadır.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>5. "Olduğu Gibi" Hizmet ve Sorumluluk Sınırı</h2>
+          <p>
+            Draw Memory, <strong>"olduğu gibi" (as-is)</strong> ve <strong>"mevcut olduğu haliyle" (as-available)</strong>
+            sunulmaktadır. Uygulamanın kesintisiz, hatasız, her cihazla uyumlu olacağına veya tüm teknik sorunların
+            derhal giderileceğine dair açık ya da zımni herhangi bir garanti verilmez.
+          </p>
+          <p>
+            Yürürlükteki hukukun izin verdiği azami ölçüde, <strong>Görkem Ülker (MaviŞeftali)</strong>; uygulamanın
+            kullanılmasından veya kullanılamamasından kaynaklanabilecek dolaylı, arızi, özel ya da netice kabilinden
+            zararlardan ve cihazda yerel olarak tutulan oyun verilerinin kaybından sorumlu tutulamaz. Bu hüküm,
+            mevzuattan doğan vazgeçilemez tüketici haklarını ortadan kaldırmaz.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>6. Değişiklik ve Güncelleme Hakkı</h2>
+          <p>
+            Geliştirici; Draw Memory uygulamasının özelliklerini, oyun içeriğini veya reklam yapısını güncelleme,
+            değiştirme ya da tamamen sonlandırma hakkını saklı tutar. Bu Kullanım Koşulları da zaman zaman
+            güncellenebilir; güncellenen metin yeni tarihle birlikte bu sayfada yayımlandığında yürürlüğe girer.
+            Uygulamayı kullanmaya devam etmeniz güncel koşulları kabul ettiğiniz anlamına gelir.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>7. Uygulanacak Hukuk ve İletişim</h2>
+          <p>
+            Bu Kullanım Koşulları, bulunduğunuz ülkedeki emredici tüketici koruma hükümleri saklı kalmak üzere
+            Türkiye Cumhuriyeti kanunlarına tabidir.
+          </p>
+          <p>
+            Koşullar hakkında her türlü soru, bildirim veya geri bildirim için:
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a><br>
+            Geliştirici: <strong>Görkem Ülker (MaviŞeftali)</strong><br>
+            Son güncelleme: <strong>26 Aralık 2026</strong>
+          </p>
+        </section>
+      </div>
+
+      <!-- ENGLISH CONTENT -->
+      <div class="legal-article" data-lang-content="en" hidden>
+        <section class="legal-section-block">
+          <h2>1. Acceptance of Terms</h2>
+          <p>
+            By downloading, installing, or using <strong>Draw Memory</strong>
+            (<code>com.maviseftali.drawmemory</code>), you agree to be bound by these Terms of Service and our
+            <a class="doc-link" href="privacy.html">Privacy Policy</a>. If you do not agree with these terms, please
+            do not use the app and uninstall it from your device.
+          </p>
+          <p>
+            Draw Memory is offered on Google Play for users aged <strong>13 and older (13+)</strong>. If you are a
+            minor under the laws of your jurisdiction, you may only use the app with the permission and supervision of
+            a parent or legal guardian.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>2. Intellectual Property and Copyright</h2>
+          <p>
+            All source code, artwork, drawings, sound effects, interface designs, gameplay mechanics, text, branding,
+            and logos in Draw Memory are owned by or licensed to <strong>Görkem Ülker (MaviŞeftali)</strong> and are
+            protected by applicable copyright and intellectual property laws.
+          </p>
+          <p>
+            Subject to your compliance with these terms, you are granted a limited, non-exclusive, non-transferable,
+            and revocable license to use Draw Memory for personal, non-commercial entertainment on a compatible device.
+            You may not copy, distribute, sell, sublicense, or create derivative works from the app without prior
+            written permission.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>3. Acceptable Use and Prohibited Conduct</h2>
+          <p>When using Draw Memory, you agree not to:</p>
+          <ul>
+            <li>Use cheats, bots, automation tools, or exploits to gain an unfair advantage</li>
+            <li>Reverse engineer, decompile, disassemble, or attempt to extract the source code of the app</li>
+            <li>Modify, repackage, or redistribute the app through unofficial channels</li>
+            <li>Interfere with, manipulate, or abuse app functionality, security mechanisms, or advertising systems</li>
+            <li>Use the app in any manner that violates applicable laws or infringes the rights of others</li>
+          </ul>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>4. Advertisements and Third-Party Services</h2>
+          <p>
+            Draw Memory is a free, ad-supported mobile game. Advertisements may be delivered through
+            <strong>Google AdMob</strong>, and the app integrates <strong>Google Play Services</strong> and
+            <strong>Unity</strong> for distribution and engine functionality.
+          </p>
+          <p>
+            External websites, apps, or services linked from third-party advertisements are not controlled by the
+            developer. Your interactions with them are governed by the respective third party's terms and privacy
+            policies.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>5. "As-Is" Service and Limitation of Liability</h2>
+          <p>
+            Draw Memory is provided on an <strong>"as is"</strong> and <strong>"as available"</strong> basis without
+            warranties of any kind, whether express or implied, including merchantability, fitness for a particular
+            purpose, uninterrupted access, or error-free operation.
+          </p>
+          <p>
+            To the maximum extent permitted by applicable law, <strong>Görkem Ülker (MaviŞeftali)</strong> shall not
+            be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of
+            locally stored game data, arising out of or related to your use of or inability to use the app. Nothing
+            in these terms excludes mandatory consumer rights under applicable law.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>6. Changes and Updates</h2>
+          <p>
+            We reserve the right to update, modify, suspend, or discontinue any part of Draw Memory at any time. We
+            may also revise these Terms of Service as the app evolves; updated terms become effective when published
+            on this page with a new effective date. Continued use of the app after changes are posted constitutes
+            acceptance of the updated terms.
+          </p>
+        </section>
+
+        <section class="legal-section-block">
+          <h2>7. Governing Law and Contact</h2>
+          <p>
+            These Terms of Service are governed by the laws of the Republic of Türkiye, without limiting any mandatory
+            consumer protection rights applicable in your country of residence.
+          </p>
+          <p>
+            If you have questions or feedback regarding these terms, please contact:
+            <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a><br>
+            Developer: <strong>Görkem Ülker (MaviŞeftali)</strong><br>
+            Effective date: <strong>December 26, 2026</strong>
+          </p>
+        </section>
+      </div>
+    </article>
+
+    <!-- Alt Sayfa Gezinme Çubuğu -->
+    <nav
+      class="doc-nav-bar"
+      aria-label="Belge gezinmesi"
+      data-aria-tr="Belge gezinmesi"
+      data-aria-en="Document navigation"
+    >
+      <a href="../gizlilik.html" class="back-home-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5" />
+          <path d="M11 18l-6-6 6-6" />
+        </svg>
+        <span data-i18n-tr="Gizlilik Politikalarına Dön" data-i18n-en="Back to Privacy Policies">Gizlilik Politikalarına Dön</span>
+      </a>
+      <a href="privacy.html" class="back-home-btn">
+        <span data-i18n-tr="Gizlilik Politikası" data-i18n-en="Privacy Policy">Gizlilik Politikası</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="current-year">2026</span> <span class="footer-brand">MaviŞeftali</span></span>
+      <a href="../gizlilik.html" class="footer-link" data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Gizlilik Politikaları</a>
+    </div>
+  </footer>
+
+  <script src="../script.js" defer></script>
+</body>
+</html>

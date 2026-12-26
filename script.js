@@ -1,6 +1,7 @@
 /**
  * MaviŞeftali - Vanilla JavaScript
- * Side navigation drawer controls (accessibility + focus trap) and footer year.
+ * Side navigation drawer controls (accessibility + focus trap),
+ * bilingual (TR/EN) legal page switcher, and footer year.
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -12,6 +13,98 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (currentYearEl) {
     currentYearEl.textContent = String(new Date().getFullYear());
+  }
+
+  // Bilingual TR / EN language switcher (active only on legal pages)
+  const langSwitcher = document.querySelector('[data-lang-switcher]');
+  if (langSwitcher) {
+    const langButtons = Array.from(langSwitcher.querySelectorAll('[data-lang-btn]'));
+    const langContents = Array.from(document.querySelectorAll('[data-lang-content]'));
+    const i18nElements = Array.from(document.querySelectorAll('[data-i18n-tr][data-i18n-en]'));
+    const ariaElements = Array.from(document.querySelectorAll('[data-aria-tr][data-aria-en]'));
+    const storageKey = 'maviseftali_doc_lang';
+
+    const normalizeLang = (value) => {
+      if (typeof value !== 'string') {
+        return null;
+      }
+      const lower = value.toLowerCase().trim();
+      if (lower === 'tr' || lower.startsWith('tr-')) {
+        return 'tr';
+      }
+      if (lower === 'en' || lower.startsWith('en-')) {
+        return 'en';
+      }
+      return null;
+    };
+
+    const getInitialLang = () => {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const fromUrl = normalizeLang(params.get('lang'));
+        if (fromUrl) {
+          return fromUrl;
+        }
+      } catch (err) {
+        // Ignore URL parsing errors in restricted environments
+      }
+
+      try {
+        const stored = normalizeLang(window.sessionStorage.getItem(storageKey));
+        if (stored) {
+          return stored;
+        }
+      } catch (err) {
+        // Ignore storage errors (e.g. file:// privacy restrictions)
+      }
+
+      const browserLang = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+      return browserLang.toLowerCase().startsWith('tr') ? 'tr' : 'en';
+    };
+
+    const applyLanguage = (rawLang, { persist = false } = {}) => {
+      const lang = normalizeLang(rawLang) || 'en';
+      document.documentElement.lang = lang;
+
+      const titleAttr = lang === 'tr' ? document.body.dataset.titleTr : document.body.dataset.titleEn;
+      if (titleAttr) {
+        document.title = titleAttr;
+      }
+
+      langContents.forEach((el) => {
+        el.hidden = el.dataset.langContent !== lang;
+      });
+
+      i18nElements.forEach((el) => {
+        el.textContent = lang === 'tr' ? el.dataset.i18nTr : el.dataset.i18nEn;
+      });
+
+      ariaElements.forEach((el) => {
+        el.setAttribute('aria-label', lang === 'tr' ? el.dataset.ariaTr : el.dataset.ariaEn);
+      });
+
+      langButtons.forEach((btn) => {
+        const isActive = btn.dataset.langBtn === lang;
+        btn.classList.toggle('is-active', isActive);
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+
+      if (persist) {
+        try {
+          window.sessionStorage.setItem(storageKey, lang);
+        } catch (err) {
+          // Ignore storage errors
+        }
+      }
+    };
+
+    langButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applyLanguage(btn.dataset.langBtn, { persist: true });
+      });
+    });
+
+    applyLanguage(getInitialLang());
   }
 
   if (!menuToggle || !drawer || !drawerBackdrop) {

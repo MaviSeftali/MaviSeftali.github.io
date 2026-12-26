@@ -113,10 +113,17 @@ button {
 .play-store-btn:focus-visible,
 .social-btn:focus-visible,
 .legal-doc-link:focus-visible,
+.lang-btn:focus-visible,
+.doc-link:focus-visible,
+.service-link-card:focus-visible,
 .back-home-btn:focus-visible,
 .footer-link:focus-visible {
   outline: 2px solid var(--mavi);
   outline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 /* =========================================================
@@ -1014,5 +1021,268 @@ button {
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================================
+   Published Status Pill & Legal Document Pages
+   ========================================================= */
+.status-pill--ready {
+  background-color: var(--mavi-soft);
+  color: var(--mavi);
+}
+
+.doc-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.doc-title-group {
+  min-width: 0;
+  flex: 1 1 320px;
+}
+
+.doc-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.85rem, 4.2vw, 2.45rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.doc-subtitle {
+  margin: 0.45rem 0 0;
+  color: var(--ink-muted);
+  font-size: 0.98rem;
+  font-weight: 500;
+}
+
+.lang-switch {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  background-color: var(--surface);
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 0 3px 0 var(--ink);
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  padding: 0.48rem 0.9rem;
+  border: 0;
+  border-radius: 8px;
+  background-color: transparent;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.lang-btn:hover {
+  background-color: var(--mavi-soft);
+  color: var(--ink);
+}
+
+.lang-btn.is-active,
+.lang-btn[aria-pressed="true"] {
+  background-color: var(--mavi);
+  color: #ffffff;
+}
+
+.doc-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.85rem;
+  padding: 1.1rem 1.25rem;
+  background-color: var(--canvas);
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  margin-bottom: 1.75rem;
+}
+
+.doc-meta-item {
+  min-width: 0;
+}
+
+.doc-meta-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  margin-bottom: 0.15rem;
+}
+
+.doc-meta-value {
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.legal-sheet {
+  background-color: var(--surface);
+  border: 2px solid var(--ink);
+  border-top: 5px solid var(--mavi);
+  border-radius: 18px;
+  padding: clamp(1.35rem, 4vw, 2.5rem);
+  box-shadow: 0 6px 0 var(--shadow-soft);
+  margin-bottom: 2rem;
+}
+
+.legal-sheet--terms {
+  border-top-color: var(--seftali);
+}
+
+.legal-section-block {
+  margin-top: 1.9rem;
+  padding-top: 1.65rem;
+  border-top: 1.5px solid var(--line);
+}
+
+.legal-article > .legal-section-block:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.legal-section-block h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.18rem, 2.4vw, 1.38rem);
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.legal-section-block p,
+.legal-section-block li {
+  max-width: 68ch;
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--ink);
+}
+
+.legal-section-block p {
+  margin: 0 0 0.85rem;
+}
+
+.legal-section-block p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-section-block ul {
+  margin: 0.4rem 0 0.95rem;
+  padding-left: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.doc-link {
+  color: var(--mavi);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  transition: color 0.18s ease;
+}
+
+.doc-link:hover {
+  color: var(--mavi-hover);
+}
+
+.legal-callout {
+  margin: 1rem 0 0;
+  padding: 1rem 1.15rem;
+  background-color: var(--seftali-soft);
+  border: 1.5px solid var(--seftali);
+  border-left: 4px solid var(--seftali-ink);
+  border-radius: 12px;
+  max-width: 68ch;
+}
+
+.legal-callout p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.legal-callout p + p {
+  margin-top: 0.65rem;
+}
+
+.legal-section-block .service-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.65rem 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 68ch;
+}
+
+.service-link-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.78rem 1rem;
+  background-color: var(--canvas);
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s var(--ease-snappy);
+}
+
+.service-link-card:hover {
+  background-color: var(--mavi-soft);
+  border-color: var(--mavi);
+  transform: translateX(3px);
+}
+
+.service-link-domain {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--mavi);
+  word-break: break-all;
+}
+
+.doc-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 3.5rem;
+}
+
+@media (max-width: 600px) {
+  .doc-nav-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .doc-nav-bar .back-home-btn {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .service-link-card {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
