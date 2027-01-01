@@ -1,27 +1,30 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Draw Memory kullanım koşulları / Terms of Service (Türkçe / English).">
-  <meta name="theme-color" content="#f3f7fc">
-  <title>Draw Memory Kullanım Koşulları | MaviŞeftali</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f3f7fc'/%3E%3Cpath d='M32 20c-10 0-18 7.6-18 17 0 9.6 8 17 18 17s18-7.4 18-17c0-9.4-8-17-18-17Z' fill='%23ff8b60' stroke='%2315284a' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M32 20c0-5-1-8.5-3.5-10.5' fill='none' stroke='%2315284a' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M32 20c3-7.5 10.5-10.5 16.5-8.5-1.5 6.5-8.5 10-16.5 8.5Z' fill='%231e64dc' stroke='%2315284a' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="description" content="Draw Memory Terms of Service (English / Türkçe).">
+  <meta name="theme-color" content="#1e9eb8">
+  <title>Draw Memory Terms of Service | MaviŞeftali</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%231e9eb8'/%3E%3Crect y='0' width='16' height='4' fill='%235ce1e6'/%3E%3Crect y='4' width='16' height='4' fill='%2334c6d3'/%3E%3Crect y='12' width='16' height='4' fill='%230e5370'/%3E%3Crect x='2' y='7' width='2' height='2' fill='%23fffbf2'/%3E%3Crect x='5' y='6' width='6' height='4' fill='%23ff9666'/%3E%3Crect x='11' y='7' width='2' height='2' fill='%23ff9666'/%3E%3Crect x='7' y='5' width='4' height='1' fill='%23ffc49e'/%3E%3Crect x='10' y='7' width='1' height='1' fill='%231d2238'/%3E%3Crect x='4' y='12' width='2' height='3' fill='%235ec47f'/%3E%3Crect x='11' y='11' width='2' height='4' fill='%23ff789c'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body
   data-title-tr="Draw Memory Kullanım Koşulları | MaviŞeftali"
   data-title-en="Draw Memory Terms of Service | MaviŞeftali"
 >
-  <!-- Sol Üst Hamburger Menü Butonu -->
+  <!-- 60 FPS Tropical Underwater Pixel-Art Parallax Canvas -->
+  <canvas id="pixel-sky-canvas" class="pixel-bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top-Left Hamburger Menu Button -->
   <button
     id="menu-toggle"
     class="menu-toggle"
     type="button"
-    aria-label="Menüyü aç"
+    aria-label="Open menu"
     data-aria-tr="Menüyü aç"
     data-aria-en="Open menu"
     aria-expanded="false"
@@ -32,63 +35,79 @@
     <span class="hamburger-line"></span>
   </button>
 
-  <!-- Menü Arka Plan Örtüsü -->
+  <!-- Drawer Backdrop -->
   <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
 
-  <!-- Soldan Açılan Gezinme Paneli -->
+  <!-- Slide-Out Pixel Navigation Drawer -->
   <aside
     id="side-drawer"
     class="side-drawer"
     role="dialog"
     aria-modal="true"
-    aria-label="Gezinme menüsü"
+    aria-label="Navigation menu"
     data-aria-tr="Gezinme menüsü"
     data-aria-en="Navigation menu"
     aria-hidden="true"
   >
     <div class="drawer-header">
       <div class="drawer-brand">
-        <svg class="drawer-brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
-          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
-          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
-        </svg>
         <span class="drawer-brand-text">MaviŞeftali</span>
       </div>
       <button
         id="drawer-close"
         class="drawer-close"
         type="button"
-        aria-label="Menüyü kapat"
+        aria-label="Close menu"
         data-aria-tr="Menüyü kapat"
         data-aria-en="Close menu"
       >
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M18 6L6 18" />
-          <path d="M6 6L18 18" />
+        <svg width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="3" y="3" width="2" height="2" fill="#1d2238" />
+          <rect x="5" y="5" width="2" height="2" fill="#1d2238" />
+          <rect x="7" y="7" width="2" height="2" fill="#1d2238" />
+          <rect x="9" y="9" width="2" height="2" fill="#1d2238" />
+          <rect x="11" y="11" width="2" height="2" fill="#1d2238" />
+          <rect x="11" y="3" width="2" height="2" fill="#1d2238" />
+          <rect x="9" y="5" width="2" height="2" fill="#1d2238" />
+          <rect x="5" y="9" width="2" height="2" fill="#1d2238" />
+          <rect x="3" y="11" width="2" height="2" fill="#1d2238" />
         </svg>
       </button>
     </div>
 
-    <nav class="drawer-nav" aria-label="Ana menü" data-aria-tr="Ana menü" data-aria-en="Main menu">
+    <nav class="drawer-nav" aria-label="Main menu" data-aria-tr="Ana menü" data-aria-en="Main menu">
       <ul class="drawer-list">
         <li>
           <a href="../index.html" class="drawer-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 10.5L12 3l9 7.5" />
-              <path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5" />
-              <path d="M9.5 21v-6h5v6" />
+            <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="7" y="2" width="2" height="1" fill="currentColor" />
+              <rect x="6" y="3" width="4" height="1" fill="currentColor" />
+              <rect x="5" y="4" width="6" height="1" fill="currentColor" />
+              <rect x="4" y="5" width="8" height="1" fill="currentColor" />
+              <rect x="3" y="6" width="10" height="1" fill="currentColor" />
+              <rect x="2" y="7" width="12" height="1" fill="currentColor" />
+              <rect x="3" y="8" width="10" height="6" fill="currentColor" />
+              <rect x="7" y="10" width="2" height="4" fill="#fffbf2" />
             </svg>
-            <span data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Ana Sayfa</span>
+            <span data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Home</span>
           </a>
         </li>
         <li>
           <a href="../gizlilik.html" class="drawer-link is-active">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3l7 3v5.2c0 4.5-3 8.5-7 9.8-4-1.3-7-5.3-7-9.8V6l7-3Z" />
-              <path d="M9.5 12l1.8 1.8 3.4-3.6" />
+            <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="4" y="2" width="8" height="1" fill="currentColor" />
+              <rect x="3" y="3" width="10" height="5" fill="currentColor" />
+              <rect x="4" y="8" width="8" height="2" fill="currentColor" />
+              <rect x="5" y="10" width="6" height="2" fill="currentColor" />
+              <rect x="6" y="12" width="4" height="1" fill="currentColor" />
+              <rect x="7" y="13" width="2" height="1" fill="currentColor" />
+              <rect x="5" y="7" width="1" height="1" fill="#fffbf2" />
+              <rect x="6" y="8" width="1" height="1" fill="#fffbf2" />
+              <rect x="7" y="7" width="1" height="1" fill="#fffbf2" />
+              <rect x="8" y="6" width="1" height="1" fill="#fffbf2" />
+              <rect x="9" y="5" width="1" height="1" fill="#fffbf2" />
             </svg>
-            <span data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Gizlilik Politikaları</span>
+            <span data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Privacy Policies</span>
           </a>
         </li>
       </ul>
@@ -98,68 +117,84 @@
   </aside>
 
   <main class="page-container">
-    <!-- Üst Marka Bağlantısı -->
-    <div class="legal-top-brand">
-      <a
-        href="../index.html"
-        class="brand-link"
-        aria-label="MaviŞeftali ana sayfasına dön"
-        data-aria-tr="MaviŞeftali ana sayfasına dön"
-        data-aria-en="Return to MaviŞeftali home page"
-      >
-        <svg class="brand-link-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
-          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
-          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
-        </svg>
-        <span class="brand-link-text">MaviŞeftali</span>
-      </a>
-    </div>
-
-    <!-- Belge Başlığı ve Dil Geçiş Anahtarı -->
-    <header class="legal-header">
-      <div class="doc-header-row">
-        <div class="doc-title-group">
-          <h1
-            class="doc-title"
-            data-i18n-tr="Kullanım Koşulları"
-            data-i18n-en="Terms of Service"
-          >Kullanım Koşulları</h1>
-          <p class="doc-subtitle">Draw Memory (com.maviseftali.drawmemory)</p>
-        </div>
-
-        <div
-          class="lang-switch"
-          role="group"
-          aria-label="Dil seçimi"
-          data-aria-tr="Dil seçimi"
-          data-aria-en="Language selection"
-          data-lang-switcher
-        >
-          <button type="button" class="lang-btn is-active" data-lang-btn="tr" aria-pressed="true">Türkçe</button>
-          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">English</button>
-        </div>
+    <!-- Top Pixel Navigation Bar -->
+    <div class="legal-top-nav">
+      <div class="legal-nav-left">
+        <a
+          href="../index.html"
+          class="px-btn px-btn--sm"
+          data-i18n-tr="← Ana Sayfaya Dön"
+          data-i18n-en="← Back to Home"
+        >← Back to Home</a>
+        <span class="game-pixel-badge">
+          <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="2" y="2" width="12" height="12" fill="#1d2238" />
+            <rect x="3" y="3" width="10" height="10" fill="#fffbf2" />
+            <rect x="5" y="9" width="4" height="2" fill="#1e9eb8" />
+            <rect x="7" y="5" width="4" height="2" fill="#1e9eb8" />
+            <rect x="7" y="7" width="2" height="2" fill="#1e9eb8" />
+            <rect x="4" y="9" width="2" height="2" fill="#ff9666" />
+          </svg>
+          <span>Draw Memory</span>
+        </span>
       </div>
 
-      <!-- Özet Künye -->
+      <div
+        class="lang-switch"
+        role="group"
+        aria-label="Language selection"
+        data-aria-tr="Dil seçimi"
+        data-aria-en="Language selection"
+        data-lang-switcher
+      >
+        <svg class="lang-globe" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="5" y="2" width="6" height="1" fill="#1d2238" />
+          <rect x="5" y="13" width="6" height="1" fill="#1d2238" />
+          <rect x="3" y="3" width="2" height="1" fill="#1d2238" />
+          <rect x="11" y="3" width="2" height="1" fill="#1d2238" />
+          <rect x="3" y="12" width="2" height="1" fill="#1d2238" />
+          <rect x="11" y="12" width="2" height="1" fill="#1d2238" />
+          <rect x="2" y="4" width="1" height="8" fill="#1d2238" />
+          <rect x="13" y="4" width="1" height="8" fill="#1d2238" />
+          <rect x="3" y="4" width="10" height="8" fill="#34c6d3" />
+          <rect x="5" y="3" width="6" height="10" fill="#34c6d3" />
+          <rect x="4" y="4" width="3" height="3" fill="#5ec47f" />
+          <rect x="9" y="7" width="3" height="3" fill="#5ec47f" />
+          <rect x="7" y="3" width="2" height="10" fill="#1d2238" fill-opacity="0.28" />
+          <rect x="3" y="7" width="10" height="2" fill="#1d2238" fill-opacity="0.28" />
+        </svg>
+        <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="tr" aria-pressed="false">TR</button>
+      </div>
+    </div>
+
+    <!-- Document Header & Metadata -->
+    <header class="legal-header">
+      <h1
+        class="doc-title"
+        data-i18n-tr="Kullanım Koşulları"
+        data-i18n-en="Terms of Service"
+      >Terms of Service</h1>
+      <p class="doc-subtitle">Draw Memory (com.maviseftali.drawmemory)</p>
+
       <div class="doc-meta-grid">
         <div class="doc-meta-item">
-          <span class="doc-meta-label" data-i18n-tr="Uygulama" data-i18n-en="Application">Uygulama</span>
+          <span class="doc-meta-label" data-i18n-tr="Uygulama" data-i18n-en="Application">Application</span>
           <span class="doc-meta-value">Draw Memory</span>
         </div>
         <div class="doc-meta-item">
-          <span class="doc-meta-label" data-i18n-tr="Geliştirici" data-i18n-en="Developer">Geliştirici</span>
+          <span class="doc-meta-label" data-i18n-tr="Geliştirici" data-i18n-en="Developer">Developer</span>
           <span class="doc-meta-value">Görkem Ülker (MaviŞeftali)</span>
         </div>
         <div class="doc-meta-item">
-          <span class="doc-meta-label" data-i18n-tr="İletişim E-postası" data-i18n-en="Contact Email">İletişim E-postası</span>
+          <span class="doc-meta-label" data-i18n-tr="İletişim E-postası" data-i18n-en="Contact Email">Contact Email</span>
           <span class="doc-meta-value">
             <a class="doc-link" href="mailto:gorkemulker2005@gmail.com">gorkemulker2005@gmail.com</a>
           </span>
         </div>
         <div class="doc-meta-item">
-          <span class="doc-meta-label" data-i18n-tr="Yürürlük ve Güncelleme Tarihi" data-i18n-en="Effective &amp; Updated Date">Yürürlük ve Güncelleme Tarihi</span>
-          <span class="doc-meta-value" data-i18n-tr="26 Aralık 2026" data-i18n-en="December 26, 2026">26 Aralık 2026</span>
+          <span class="doc-meta-label" data-i18n-tr="Yürürlük ve Güncelleme Tarihi" data-i18n-en="Effective &amp; Updated Date">Effective &amp; Updated Date</span>
+          <span class="doc-meta-value" data-i18n-tr="26 Aralık 2026" data-i18n-en="December 26, 2026">December 26, 2026</span>
         </div>
       </div>
     </header>
@@ -167,7 +202,7 @@
     <!-- Ana Hukuki Metin -->
     <article class="legal-sheet legal-sheet--terms">
       <!-- TÜRKÇE İÇERİK -->
-      <div class="legal-article" data-lang-content="tr">
+      <div class="legal-article" data-lang-content="tr" hidden>
         <section class="legal-section-block">
           <h2>1. Koşulların Kabulü</h2>
           <p>
@@ -265,7 +300,7 @@
       </div>
 
       <!-- ENGLISH CONTENT -->
-      <div class="legal-article" data-lang-content="en" hidden>
+      <div class="legal-article" data-lang-content="en">
         <section class="legal-section-block">
           <h2>1. Acceptance of Terms</h2>
           <p>
@@ -366,34 +401,27 @@
     <!-- Alt Sayfa Gezinme Çubuğu -->
     <nav
       class="doc-nav-bar"
-      aria-label="Belge gezinmesi"
+      aria-label="Document navigation"
       data-aria-tr="Belge gezinmesi"
       data-aria-en="Document navigation"
     >
       <a href="../gizlilik.html" class="back-home-btn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M19 12H5" />
-          <path d="M11 18l-6-6 6-6" />
-        </svg>
-        <span data-i18n-tr="Gizlilik Politikalarına Dön" data-i18n-en="Back to Privacy Policies">Gizlilik Politikalarına Dön</span>
+        <span data-i18n-tr="← Gizlilik Politikalarına Dön" data-i18n-en="← Back to Privacy Policies">← Back to Privacy Policies</span>
       </a>
       <a href="privacy.html" class="back-home-btn">
-        <span data-i18n-tr="Gizlilik Politikası" data-i18n-en="Privacy Policy">Gizlilik Politikası</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M5 12h14" />
-          <path d="M13 6l6 6-6 6" />
-        </svg>
+        <span data-i18n-tr="Gizlilik Politikası →" data-i18n-en="Privacy Policy →">Privacy Policy →</span>
       </a>
     </nav>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>© <span id="current-year">2026</span> <span class="footer-brand">MaviŞeftali</span></span>
-      <a href="../gizlilik.html" class="footer-link" data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Gizlilik Politikaları</a>
+      <span>© <span id="current-year">2027</span> <span class="footer-brand">MaviŞeftali</span></span>
+      <a href="../gizlilik.html" class="footer-link" data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Privacy Policies</a>
     </div>
   </footer>
 
+  <script src="../assets/js/parallax.js" defer></script>
   <script src="../script.js" defer></script>
 </body>
 </html>

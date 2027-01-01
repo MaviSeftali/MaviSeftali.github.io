@@ -1,24 +1,32 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MaviŞeftali oyunlarına ait gizlilik politikaları ve kullanım koşulları merkezi.">
-  <meta name="theme-color" content="#f3f7fc">
-  <title>Gizlilik Politikaları | MaviŞeftali</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f3f7fc'/%3E%3Cpath d='M32 20c-10 0-18 7.6-18 17 0 9.6 8 17 18 17s18-7.4 18-17c0-9.4-8-17-18-17Z' fill='%23ff8b60' stroke='%2315284a' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M32 20c0-5-1-8.5-3.5-10.5' fill='none' stroke='%2315284a' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M32 20c3-7.5 10.5-10.5 16.5-8.5-1.5 6.5-8.5 10-16.5 8.5Z' fill='%231e64dc' stroke='%2315284a' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="description" content="Privacy policies and terms of service hub for MaviŞeftali games.">
+  <meta name="theme-color" content="#1e9eb8">
+  <title>Privacy Policies | MaviŞeftali</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%231e9eb8'/%3E%3Crect y='0' width='16' height='4' fill='%235ce1e6'/%3E%3Crect y='4' width='16' height='4' fill='%2334c6d3'/%3E%3Crect y='12' width='16' height='4' fill='%230e5370'/%3E%3Crect x='2' y='7' width='2' height='2' fill='%23fffbf2'/%3E%3Crect x='5' y='6' width='6' height='4' fill='%23ff9666'/%3E%3Crect x='11' y='7' width='2' height='2' fill='%23ff9666'/%3E%3Crect x='7' y='5' width='4' height='1' fill='%23ffc49e'/%3E%3Crect x='10' y='7' width='1' height='1' fill='%231d2238'/%3E%3Crect x='4' y='12' width='2' height='3' fill='%235ec47f'/%3E%3Crect x='11' y='11' width='2' height='4' fill='%23ff789c'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <!-- Sol Üst Hamburger Menü Butonu -->
+<body
+  data-title-tr="Gizlilik Politikaları | MaviŞeftali"
+  data-title-en="Privacy Policies | MaviŞeftali"
+>
+  <!-- 60 FPS Tropical Underwater Pixel-Art Parallax Canvas -->
+  <canvas id="pixel-sky-canvas" class="pixel-bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top-Left Hamburger Menu Button -->
   <button
     id="menu-toggle"
     class="menu-toggle"
     type="button"
-    aria-label="Menüyü aç"
+    aria-label="Open menu"
+    data-aria-tr="Menüyü aç"
+    data-aria-en="Open menu"
     aria-expanded="false"
     aria-controls="side-drawer"
   >
@@ -27,65 +35,81 @@
     <span class="hamburger-line"></span>
   </button>
 
-  <!-- Menü Arka Plan Örtüsü -->
+  <!-- Drawer Backdrop -->
   <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
 
-  <!-- Soldan Açılan Gezinme Paneli -->
+  <!-- Slide-Out Pixel Navigation Drawer -->
   <aside
     id="side-drawer"
     class="side-drawer"
     role="dialog"
     aria-modal="true"
-    aria-label="Gezinme menüsü"
+    aria-label="Navigation menu"
+    data-aria-tr="Gezinme menüsü"
+    data-aria-en="Navigation menu"
     aria-hidden="true"
   >
     <div class="drawer-header">
       <div class="drawer-brand">
-        <svg class="drawer-brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
-          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
-          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
-        </svg>
         <span class="drawer-brand-text">MaviŞeftali</span>
       </div>
-      <button id="drawer-close" class="drawer-close" type="button" aria-label="Menüyü kapat">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M18 6L6 18" />
-          <path d="M6 6L18 18" />
+      <button
+        id="drawer-close"
+        class="drawer-close"
+        type="button"
+        aria-label="Close menu"
+        data-aria-tr="Menüyü kapat"
+        data-aria-en="Close menu"
+      >
+        <svg width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="3" y="3" width="2" height="2" fill="#1d2238" />
+          <rect x="5" y="5" width="2" height="2" fill="#1d2238" />
+          <rect x="7" y="7" width="2" height="2" fill="#1d2238" />
+          <rect x="9" y="9" width="2" height="2" fill="#1d2238" />
+          <rect x="11" y="11" width="2" height="2" fill="#1d2238" />
+          <rect x="11" y="3" width="2" height="2" fill="#1d2238" />
+          <rect x="9" y="5" width="2" height="2" fill="#1d2238" />
+          <rect x="5" y="9" width="2" height="2" fill="#1d2238" />
+          <rect x="3" y="11" width="2" height="2" fill="#1d2238" />
         </svg>
       </button>
     </div>
 
-    <nav class="drawer-nav" aria-label="Ana menü">
+    <nav class="drawer-nav" aria-label="Main menu" data-aria-tr="Ana menü" data-aria-en="Main menu">
       <ul class="drawer-list">
         <li>
           <a href="index.html" class="drawer-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 10.5L12 3l9 7.5" />
-              <path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5" />
-              <path d="M9.5 21v-6h5v6" />
+            <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="7" y="2" width="2" height="1" fill="currentColor" />
+              <rect x="6" y="3" width="4" height="1" fill="currentColor" />
+              <rect x="5" y="4" width="6" height="1" fill="currentColor" />
+              <rect x="4" y="5" width="8" height="1" fill="currentColor" />
+              <rect x="3" y="6" width="10" height="1" fill="currentColor" />
+              <rect x="2" y="7" width="12" height="1" fill="currentColor" />
+              <rect x="3" y="8" width="10" height="6" fill="currentColor" />
+              <rect x="7" y="10" width="2" height="4" fill="#fffbf2" />
             </svg>
-            <span>Ana Sayfa</span>
+            <span data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Home</span>
           </a>
         </li>
         <li>
           <a href="gizlilik.html" class="drawer-link is-active" aria-current="page">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3l7 3v5.2c0 4.5-3 8.5-7 9.8-4-1.3-7-5.3-7-9.8V6l7-3Z" />
-              <path d="M9.5 12l1.8 1.8 3.4-3.6" />
+            <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="4" y="2" width="8" height="1" fill="currentColor" />
+              <rect x="3" y="3" width="10" height="5" fill="currentColor" />
+              <rect x="4" y="8" width="8" height="2" fill="currentColor" />
+              <rect x="5" y="10" width="6" height="2" fill="currentColor" />
+              <rect x="6" y="12" width="4" height="1" fill="currentColor" />
+              <rect x="7" y="13" width="2" height="1" fill="currentColor" />
+              <rect x="5" y="7" width="1" height="1" fill="#fffbf2" />
+              <rect x="6" y="8" width="1" height="1" fill="#fffbf2" />
+              <rect x="7" y="7" width="1" height="1" fill="#fffbf2" />
+              <rect x="8" y="6" width="1" height="1" fill="#fffbf2" />
+              <rect x="9" y="5" width="1" height="1" fill="#fffbf2" />
             </svg>
-            <span>Gizlilik Politikaları</span>
+            <span data-i18n-tr="Gizlilik Politikaları" data-i18n-en="Privacy Policies">Privacy Policies</span>
           </a>
         </li>
-        <!--
-          İleride yeni sayfa eklemek için yukarıdaki <li> bloğunu kopyalayın:
-          <li>
-            <a href="hakkimda.html" class="drawer-link">
-              ... SVG ikon ...
-              <span>Hakkımda</span>
-            </a>
-          </li>
-        -->
       </ul>
     </nav>
 
@@ -93,122 +117,182 @@
   </aside>
 
   <main class="page-container">
-    <!-- Üst Marka Bağlantısı -->
-    <div class="legal-top-brand">
-      <a href="index.html" class="brand-link" aria-label="MaviŞeftali ana sayfasına dön">
-        <svg class="brand-link-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-          <path d="M24 15.5C15.5 15.5 9.5 21.8 9.5 29.3C9.5 36.8 15.8 42.5 24 42.5C32.2 42.5 38.5 36.8 38.5 29.3C38.5 21.8 32.5 15.5 24 15.5Z" fill="#ff8b60" stroke="#15284a" stroke-width="2.6" stroke-linejoin="round" />
-          <path d="M24 15.5C24 11.4 23 8.8 21 7.2" stroke="#15284a" stroke-width="2.5" stroke-linecap="round" />
-          <path d="M24 15.5C26.4 9.5 32.2 6.8 37.5 8.5C36.2 13.8 30.8 16.8 24 15.5Z" fill="#1e64dc" stroke="#15284a" stroke-width="2.3" stroke-linejoin="round" />
+    <!-- Top Pixel Navigation Bar -->
+    <div class="legal-top-nav">
+      <div class="legal-nav-left">
+        <a
+          href="index.html"
+          class="px-btn px-btn--sm"
+          data-i18n-tr="← Ana Sayfaya Dön"
+          data-i18n-en="← Back to Home"
+        >← Back to Home</a>
+        <span class="game-pixel-badge">
+          <span>MaviŞeftali</span>
+        </span>
+      </div>
+
+      <div
+        class="lang-switch"
+        role="group"
+        aria-label="Language selection"
+        data-aria-tr="Dil seçimi"
+        data-aria-en="Language selection"
+        data-lang-switcher
+      >
+        <svg class="lang-globe" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="5" y="2" width="6" height="1" fill="#1d2238" />
+          <rect x="5" y="13" width="6" height="1" fill="#1d2238" />
+          <rect x="3" y="3" width="2" height="1" fill="#1d2238" />
+          <rect x="11" y="3" width="2" height="1" fill="#1d2238" />
+          <rect x="3" y="12" width="2" height="1" fill="#1d2238" />
+          <rect x="11" y="12" width="2" height="1" fill="#1d2238" />
+          <rect x="2" y="4" width="1" height="8" fill="#1d2238" />
+          <rect x="13" y="4" width="1" height="8" fill="#1d2238" />
+          <rect x="3" y="4" width="10" height="8" fill="#34c6d3" />
+          <rect x="5" y="3" width="6" height="10" fill="#34c6d3" />
+          <rect x="4" y="4" width="3" height="3" fill="#5ec47f" />
+          <rect x="9" y="7" width="3" height="3" fill="#5ec47f" />
+          <rect x="7" y="3" width="2" height="10" fill="#1d2238" fill-opacity="0.28" />
+          <rect x="3" y="7" width="10" height="2" fill="#1d2238" fill-opacity="0.28" />
         </svg>
-        <span class="brand-link-text">MaviŞeftali</span>
-      </a>
+        <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="tr" aria-pressed="false">TR</button>
+      </div>
     </div>
 
-    <!-- Sayfa Başlığı -->
+    <!-- Page Header -->
     <header class="legal-header">
-      <h1 class="legal-title">Gizlilik Politikaları</h1>
-      <p class="legal-intro">
-        MaviŞeftali oyunlarına ait gizlilik politikaları ve kullanım koşulları bu sayfada toplanır.
+      <h1
+        class="legal-title"
+        data-i18n-tr="Gizlilik Politikaları"
+        data-i18n-en="Privacy Policies"
+      >Privacy Policies</h1>
+      <p
+        class="legal-intro"
+        data-i18n-tr="MaviŞeftali oyunlarına ait gizlilik politikaları ve kullanım koşulları bu sayfada toplanır."
+        data-i18n-en="Privacy policies and terms of service for MaviŞeftali games are collected here."
+      >
+        Privacy policies and terms of service for MaviŞeftali games are collected here.
       </p>
     </header>
 
-    <!-- Yasal Belge Merkezi -->
+    <!-- Legal Documents Center -->
     <section class="legal-hub" aria-labelledby="legal-games-heading">
-      <h2 id="legal-games-heading" class="sr-only">Oyunlara göre yasal belgeler</h2>
+      <h2 id="legal-games-heading" class="sr-only">Legal documents by game</h2>
 
-      <!-- Draw Memory Yasal Kartı -->
+      <!-- Draw Memory Legal Card -->
       <article class="legal-game">
         <div class="legal-game-head">
           <h3 class="legal-game-title">Draw Memory</h3>
-          <span class="status-pill status-pill--ready">Yayında</span>
+          <span class="status-pill status-pill--ready" data-i18n-tr="Yayında" data-i18n-en="Live">Live</span>
         </div>
 
         <div class="legal-doc-list">
           <a href="draw-memory/privacy.html" class="legal-doc-link">
             <span class="legal-doc-name">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3l7 3v5.2c0 4.5-3 8.5-7 9.8-4-1.3-7-5.3-7-9.8V6l7-3Z" />
-                <path d="M9.5 12l1.8 1.8 3.4-3.6" />
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="4" y="2" width="8" height="1" fill="currentColor" />
+                <rect x="3" y="3" width="10" height="5" fill="currentColor" />
+                <rect x="4" y="8" width="8" height="2" fill="currentColor" />
+                <rect x="5" y="10" width="6" height="2" fill="currentColor" />
+                <rect x="6" y="12" width="4" height="1" fill="currentColor" />
+                <rect x="7" y="13" width="2" height="1" fill="currentColor" />
+                <rect x="5" y="7" width="1" height="1" fill="#fffbf2" />
+                <rect x="6" y="8" width="1" height="1" fill="#fffbf2" />
+                <rect x="7" y="7" width="1" height="1" fill="#fffbf2" />
+                <rect x="8" y="6" width="1" height="1" fill="#fffbf2" />
+                <rect x="9" y="5" width="1" height="1" fill="#fffbf2" />
               </svg>
-              <span>Gizlilik Politikası</span>
+              <span data-i18n-tr="Gizlilik Politikası" data-i18n-en="Privacy Policy">Privacy Policy</span>
             </span>
-            <span class="legal-doc-status">Görüntüle</span>
+            <span class="legal-doc-status" data-i18n-tr="Görüntüle" data-i18n-en="View">View</span>
           </a>
 
           <a href="draw-memory/terms.html" class="legal-doc-link">
             <span class="legal-doc-name">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" />
-                <path d="M14 3v5h5" />
-                <path d="M9 13h6" />
-                <path d="M9 17h4" />
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="3" y="2" width="7" height="1" fill="currentColor" />
+                <rect x="3" y="3" width="8" height="1" fill="currentColor" />
+                <rect x="3" y="4" width="10" height="10" fill="currentColor" />
+                <rect x="10" y="2" width="1" height="1" fill="#fffbf2" />
+                <rect x="11" y="3" width="1" height="1" fill="#fffbf2" />
+                <rect x="5" y="6" width="6" height="1" fill="#fffbf2" />
+                <rect x="5" y="8" width="6" height="1" fill="#fffbf2" />
+                <rect x="5" y="10" width="4" height="1" fill="#fffbf2" />
               </svg>
-              <span>Kullanım Koşulları</span>
+              <span data-i18n-tr="Kullanım Koşulları" data-i18n-en="Terms of Service">Terms of Service</span>
             </span>
-            <span class="legal-doc-status">Görüntüle</span>
+            <span class="legal-doc-status" data-i18n-tr="Görüntüle" data-i18n-en="View">View</span>
           </a>
         </div>
       </article>
 
-      <!-- DUAL Yasal Kartı -->
+      <!-- AeroVersus Legal Card -->
       <article class="legal-game">
         <div class="legal-game-head">
-          <h3 class="legal-game-title">DUAL</h3>
-          <span class="status-pill status-pill--ready">Yayında</span>
+          <h3 class="legal-game-title">AeroVersus</h3>
+          <span class="status-pill status-pill--ready" data-i18n-tr="Yayında" data-i18n-en="Live">Live</span>
         </div>
 
         <div class="legal-doc-list">
-          <a href="dual/privacy.html" class="legal-doc-link">
+          <a href="aeroversus/privacy.html" class="legal-doc-link">
             <span class="legal-doc-name">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3l7 3v5.2c0 4.5-3 8.5-7 9.8-4-1.3-7-5.3-7-9.8V6l7-3Z" />
-                <path d="M9.5 12l1.8 1.8 3.4-3.6" />
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="4" y="2" width="8" height="1" fill="currentColor" />
+                <rect x="3" y="3" width="10" height="5" fill="currentColor" />
+                <rect x="4" y="8" width="8" height="2" fill="currentColor" />
+                <rect x="5" y="10" width="6" height="2" fill="currentColor" />
+                <rect x="6" y="12" width="4" height="1" fill="currentColor" />
+                <rect x="7" y="13" width="2" height="1" fill="currentColor" />
+                <rect x="5" y="7" width="1" height="1" fill="#fffbf2" />
+                <rect x="6" y="8" width="1" height="1" fill="#fffbf2" />
+                <rect x="7" y="7" width="1" height="1" fill="#fffbf2" />
+                <rect x="8" y="6" width="1" height="1" fill="#fffbf2" />
+                <rect x="9" y="5" width="1" height="1" fill="#fffbf2" />
               </svg>
-              <span>Gizlilik Politikası</span>
+              <span data-i18n-tr="Gizlilik Politikası" data-i18n-en="Privacy Policy">Privacy Policy</span>
             </span>
-            <span class="legal-doc-status">Görüntüle</span>
+            <span class="legal-doc-status" data-i18n-tr="Görüntüle" data-i18n-en="View">View</span>
           </a>
 
-          <a href="dual/terms.html" class="legal-doc-link">
+          <a href="aeroversus/terms.html" class="legal-doc-link">
             <span class="legal-doc-name">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" />
-                <path d="M14 3v5h5" />
-                <path d="M9 13h6" />
-                <path d="M9 17h4" />
+              <svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="3" y="2" width="7" height="1" fill="currentColor" />
+                <rect x="3" y="3" width="8" height="1" fill="currentColor" />
+                <rect x="3" y="4" width="10" height="10" fill="currentColor" />
+                <rect x="10" y="2" width="1" height="1" fill="#fffbf2" />
+                <rect x="11" y="3" width="1" height="1" fill="#fffbf2" />
+                <rect x="5" y="6" width="6" height="1" fill="#fffbf2" />
+                <rect x="5" y="8" width="6" height="1" fill="#fffbf2" />
+                <rect x="5" y="10" width="4" height="1" fill="#fffbf2" />
               </svg>
-              <span>Kullanım Koşulları</span>
+              <span data-i18n-tr="Kullanım Koşulları" data-i18n-en="Terms of Service">Terms of Service</span>
             </span>
-            <span class="legal-doc-status">Görüntüle</span>
+            <span class="legal-doc-status" data-i18n-tr="Görüntüle" data-i18n-en="View">View</span>
           </a>
         </div>
       </article>
 
-      <!--
-        İleride yeni bir oyun eklemek için yukarıdaki <article class="legal-game">...</article>
-        bloğunu kopyalayıp buraya yapıştırabilirsiniz.
-      -->
-
       <div class="back-home-wrap">
-        <a href="index.html" class="back-home-btn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M19 12H5" />
-            <path d="M11 18l-6-6 6-6" />
-          </svg>
-          <span>Ana sayfaya dön</span>
-        </a>
+        <a
+          href="index.html"
+          class="back-home-btn"
+          data-i18n-tr="← Ana Sayfaya Dön"
+          data-i18n-en="← Back to Home"
+        >← Back to Home</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>© <span id="current-year">2026</span> <span class="footer-brand">MaviŞeftali</span></span>
-      <a href="index.html" class="footer-link">Ana Sayfa</a>
+      <span>© <span id="current-year">2027</span> <span class="footer-brand">MaviŞeftali</span></span>
+      <a href="index.html" class="footer-link" data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Home</a>
     </div>
   </footer>
 
+  <script src="assets/js/parallax.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>

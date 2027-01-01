@@ -1,7 +1,7 @@
 /**
  * MaviŞeftali - Vanilla JavaScript
- * Side navigation drawer controls (accessibility + focus trap),
- * bilingual (TR/EN) legal page switcher, and footer year.
+ * Accessible slide-out drawer, bilingual TR/EN switcher (broadcasting to videos.js),
+ * legal clause number pixel-box enhancement, and dynamic footer year.
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -15,14 +15,36 @@ document.addEventListener('DOMContentLoaded', () => {
     currentYearEl.textContent = String(new Date().getFullYear());
   }
 
-  // Bilingual TR / EN language switcher (active only on legal pages)
-  const langSwitcher = document.querySelector('[data-lang-switcher]');
-  if (langSwitcher) {
-    const langButtons = Array.from(langSwitcher.querySelectorAll('[data-lang-btn]'));
+  // Progressive enhancement: wrap leading "1. ", "2. " numbers in legal headings inside pixel boxes
+  // without altering a single character of legal HTML content.
+  document.querySelectorAll('.legal-section-block h2').forEach((heading) => {
+    if (heading.querySelector('.clause-num')) {
+      return;
+    }
+    const text = heading.textContent.trim();
+    const match = text.match(/^(\d+\.)\s+(.+)$/);
+    if (!match) {
+      return;
+    }
+    heading.textContent = '';
+    const numSpan = document.createElement('span');
+    numSpan.className = 'clause-num';
+    numSpan.textContent = match[1];
+    const titleSpan = document.createElement('span');
+    titleSpan.className = 'clause-heading-text';
+    titleSpan.textContent = match[2];
+    heading.appendChild(numSpan);
+    heading.appendChild(titleSpan);
+  });
+
+  // Bilingual TR / EN language switcher (supports all pages)
+  const langSwitchers = Array.from(document.querySelectorAll('[data-lang-switcher]'));
+  if (langSwitchers.length > 0) {
+    const langButtons = Array.from(document.querySelectorAll('[data-lang-btn]'));
     const langContents = Array.from(document.querySelectorAll('[data-lang-content]'));
     const i18nElements = Array.from(document.querySelectorAll('[data-i18n-tr][data-i18n-en]'));
     const ariaElements = Array.from(document.querySelectorAll('[data-aria-tr][data-aria-en]'));
-    const storageKey = 'maviseftali_doc_lang';
+    const storageKey = 'maviseftali_lang';
 
     const normalizeLang = (value) => {
       if (typeof value !== 'string') {
@@ -50,7 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       try {
-        const stored = normalizeLang(window.sessionStorage.getItem(storageKey));
+        const stored = normalizeLang(window.localStorage.getItem(storageKey));
         if (stored) {
           return stored;
         }
@@ -58,8 +80,8 @@ document.addEventListener('DOMContentLoaded', () => {
         // Ignore storage errors (e.g. file:// privacy restrictions)
       }
 
-      const browserLang = (navigator.languages && navigator.languages[0]) || navigator.language || '';
-      return browserLang.toLowerCase().startsWith('tr') ? 'tr' : 'en';
+      // Always default to English on first visit
+      return 'en';
     };
 
     const applyLanguage = (rawLang, { persist = false } = {}) => {
@@ -91,11 +113,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (persist) {
         try {
-          window.sessionStorage.setItem(storageKey, lang);
+          window.localStorage.setItem(storageKey, lang);
         } catch (err) {
           // Ignore storage errors
         }
       }
+
+      // Notify dynamic modules such as assets/js/videos.js
+      document.dispatchEvent(new CustomEvent('maviseftali:langchange', { detail: { lang } }));
     };
 
     langButtons.forEach((btn) => {
